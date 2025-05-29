@@ -1,3 +1,3 @@
-Welcome to the golang wiki!
+Welcome to the Golang wiki!
 
-This repository contains fundamentals in golang
+One stop hub for everything related to Go 
